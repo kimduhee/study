@@ -15,7 +15,6 @@
 - 모든 명령은 PowerShell 기준.
 
 
-
 ```
 [소스 수정] → 빌드 → 이미지 태그 갱신 → 매니페스트 repo push → ArgoCD가 감지 → 클러스터 반영
                                        (Gitea)                (ArgoCD 담당 구간)
